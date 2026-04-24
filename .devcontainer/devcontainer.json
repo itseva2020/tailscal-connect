@@ -1,0 +1,12 @@
+{
+  "name": "My Secure Codespace",
+  "features": {
+    "ghcr.io/tailscale/codespace/tailscale:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["tailscale.vscode-tailscale"]
+    }
+  },
+  "remoteUser": "codespace"
+}
